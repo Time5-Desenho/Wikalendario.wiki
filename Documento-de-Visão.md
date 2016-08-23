@@ -13,15 +13,20 @@
 |    Data    |  Versão  |          Descrição          |     Autor     |
 |:----------:|:--------:|:---------------------------:|:-------------:|
 | 22/08/2016  |  0.1    | Adicionando tópicos ao documento | Renata Soares |
+| 22/08/2016  |  0.1    | Introdução acrescentada | Arthur Temporim |
 
 ### 1. Introdução
 
 #### 1.1 Finalidade
 
+Este documento tem como finalidade trazer uma visão comum do projeto para todos os envolvidos, tornando os objetivos e características mais claros sobre o Wikalendario.
+
 #### 1.2 Escopo
 
-#### 1.3 Referências Bibliográficas
+Os alunos da Faculdade do Gama (UnB - FGA) escolhem as disciplinas que vão cursar durante o semestre, e cada um se organiza de acordo com a demanda de cada disciplina, porém todos os alunos tem que verificar cada data dos eventos de cada matéria. O Wikalendário busca solucionar este problema tornando as atividades de alunos de mesmas disciplinas visíveis a todos, deixando os eventos públicos para os alunos cadastrados e dando a oportunidade de cada um se organizar sabendo a data de cada atividade.
 
+#### 1.3 Referências Bibliográficas
+<!--Isso aqui mesmo?-->
 #### 1.4 Visão geral
 
 ### 2. Posicionamento
