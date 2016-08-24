@@ -1,5 +1,13 @@
-# Documento de Visão
-[Histórico de Revisões](histórico-de-revisões)  
+### Histórico de Revisões
+
+| Data | Versão | Descrição | Autor |
+|:----:|:------:|:---------:|:-----:|
+| 22/08/2016 | 0.1 | Adicionando tópicos ao documento | Renata Soares |
+| 22/08/2016 | 0.2 | Introdução acrescentada | Arthur Temporim |
+| 24/08/2016 | 0.3 | Adicionando as faixas de qualidade | Renata Soares |
+
+-----------------------------------------
+
 [1. Introdução](#1-introdução)  
 [2. Posicionamento](#2-posicionamento)  
 [3. Descrição dos Envolvidos e dos Usuários](#3-descrição-dos-envolvidos-e-dos-usuários)  
@@ -8,13 +16,7 @@
 [6. Restrições](#6-restrições)  
 [7. Faixas de Qualidade](#7-faixas-de-qualidade)  
 
-### Histórico de Revisões
-
-|    Data    |  Versão  |          Descrição          |     Autor     |
-|:----------:|:--------:|:---------------------------:|:-------------:|
-| 22/08/2016  |  0.1    | Adicionando tópicos ao documento | Renata Soares |
-| 22/08/2016  |  0.2    | Introdução acrescentada | Arthur Temporim |
-| 24/08/2016 | 0.3 | Adicionando as faixas de qualidade | Renata Soares |
+-------------------------------------------
 
 ### 1. Introdução
 
@@ -63,6 +65,8 @@ Os alunos da Faculdade do Gama (UnB - FGA) escolhem as disciplinas que vão curs
 ### 5. Recursos do Produto
 
 ### 6. Restrições
+
+Devido a proposta do Wikalendario, nota-se a restrição da necessidade de um serviço de internet para ter acesso a informação atualizada dos eventos das disciplinas em que se estiver colaborando. Outra restrição presente é a disponibilidade das informações das disciplinas que estão sendo ofertadas em determinado semestre, para que se consiga automatizar o processo de cadastramento de matérias no sistema.
 
 ### 7. Faixas de Qualidade
 
