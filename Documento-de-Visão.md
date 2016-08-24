@@ -13,7 +13,8 @@
 |    Data    |  Versão  |          Descrição          |     Autor     |
 |:----------:|:--------:|:---------------------------:|:-------------:|
 | 22/08/2016  |  0.1    | Adicionando tópicos ao documento | Renata Soares |
-| 22/08/2016  |  0.1    | Introdução acrescentada | Arthur Temporim |
+| 22/08/2016  |  0.2    | Introdução acrescentada | Arthur Temporim |
+| 24/08/2016 | 0.3 | Adicionando as faixas de qualidade | Renata Soares |
 
 ### 1. Introdução
 
@@ -67,12 +68,24 @@ Os alunos da Faculdade do Gama (UnB - FGA) escolhem as disciplinas que vão curs
 
 #### 7.1 Restrições de Implementação
 
+O projeto será desenvolvido na linguagem de programação _Java_ para o sistema operacional _Android_ seguindo a arquitetura MVC (_Model-View-Controller_).
+
 #### 7.2 Requisitos do Sistema
+
+O acesso ao aplicativo será realizado atrás de aparelhos eletrônicos que portam o sistema operacional _Android_ a partir da versão 4.4 KitKat. Será necessário o uso de um serviço de _internet_ para usufruir das funcionalidades do aplicativo.
 
 #### 7.3 Requisito de Design
 
+O design será desenvolvido em XML e deverá ser intuitivo e um facilitador para o usuário.
+
 #### 7.4 Requisito de Portabilidade 
+
+O aplicativo estará disponível na _Google Play_ e será portável em aparelhos que possuam o sistema operacional _Android_ a partir da versão mínima 4.4 KitKat.
 
 #### 7.5 Requisito de Confiabilidade
 
+O sistema irá garantir a persistência e a integridade das informações/datas disponibilizadas pelos usuários.
+ 
 #### 7.6 Requisito de Privacidade
+
+O sistema se responsabilizará pela privacidade dos dados pessoais informados no cadastro pelo usuário.
