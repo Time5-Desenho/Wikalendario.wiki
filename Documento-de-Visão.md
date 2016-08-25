@@ -5,6 +5,7 @@
 | 22/08/2016 | 0.1 | Adicionando tópicos ao documento | Renata Soares |
 | 22/08/2016 | 0.2 | Introdução acrescentada | Arthur Temporim |
 | 24/08/2016 | 0.3 | Adicionando as faixas de qualidade | Renata Soares |
+| 24/08/2016 | 0.4 | Adicionando recursos e restrições | Mateus Manuel |
 
 -----------------------------------------
 
@@ -63,6 +64,16 @@ Os alunos da Faculdade do Gama (UnB - FGA) escolhem as disciplinas que vão curs
 #### 4.2. Resumo dos Recursos
 
 ### 5. Recursos do Produto
+
+O Wikalendário tem a missão de conseguir contemplar as necessidades usuais de um estudante em termos de gerenciamento de eventos e atividades de suas disciplinas. Dessa forma conterá os seguintes recursos: 
+
+* Colaboração em eventos, proporcionando ao usuário cooperar na adição de informações dos eventos e até mesmo a criação de novos eventos, 
+
+* Organização em grupos, pois em certas ocasiões os eventos que ocorrem na disciplina se limitam a um círculo de estudantes. Dessa maneira será possível criar grupos e adicionar pessoas ao mesmo.
+
+* Notificações para indicar ações dentro de uma disciplina ou grupo, bem como lembretes de eventos.
+
+<!-- * Gerenciamento da conta de usuário, para que se consiga criar, deletar a conta e atualizar e verificar as suas informações. Recurso planejado para que se tenha uma identificação de cada pessoa dentro do sistema. -->
 
 ### 6. Restrições
 
