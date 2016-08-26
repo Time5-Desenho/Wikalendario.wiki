@@ -3,9 +3,10 @@
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
 | 22/08/2016 | 0.1 | Adicionando tópicos ao documento | Renata Soares |
-| 22/08/2016 | 0.2 | Introdução acrescentada | Arthur Temporim |
+| 22/08/2016 | 0.2 | Adicionando introdução | Arthur Temporim |
 | 24/08/2016 | 0.3 | Adicionando as faixas de qualidade | Renata Soares |
 | 24/08/2016 | 0.4 | Adicionando recursos e restrições | Mateus Manuel |
+| 22/08/2016 | 0.5 | Adicionando Posicionamento | Arthur Temporim |
 
 -----------------------------------------
 
@@ -27,19 +28,41 @@ Este documento tem como finalidade trazer uma visão comum do projeto para todos
 
 #### 1.2 Escopo
 
-Os alunos da Faculdade do Gama (UnB - FGA) escolhem as disciplinas que vão cursar durante o semestre, e cada um se organiza de acordo com a demanda de cada disciplina, porém todos os alunos tem que verificar cada data dos eventos de cada matéria. O Wikalendário busca solucionar este problema tornando as atividades de alunos de mesmas disciplinas visíveis a todos, deixando os eventos públicos para os alunos cadastrados e dando a oportunidade de cada um se organizar sabendo a data de cada atividade.
+O escpo deste projeto consiste na criação de um calendário colaborativo tendo seu conteúdo criado por seus usuários, e sendo usando por mais usuários. Compartilhar atividades, avaliações ou trabalhos em comum com mais alunos interessados nesse conteúdo.
 
-#### 1.3 Referências Bibliográficas
-<!--Isso aqui mesmo?-->
-#### 1.4 Visão geral
+#### 1.3 Visão geral
+
+Os alunos da Faculdade do Gama (UnB - FGA) escolhem as disciplinas que vão cursar durante o semestre, e cada um se organiza de acordo com a demanda de cada disciplina, porém todos os alunos tem que verificar cada data dos eventos de cada matéria. O Wikalendário busca solucionar este problema tornando as atividades de alunos de mesmas disciplinas visíveis a todos, deixando os eventos públicos para os alunos cadastrados e dando a oportunidade de cada um se organizar sabendo a data de cada atividade.
 
 ### 2. Posicionamento
 
 #### 2.1  Oportunidade de Negócios
 
+Todos os alunos da FGA (Faculdade do Gama) tem o trabalho individual de se organizar levando em conta todas as atividades das disciplinas cursadas no semestre. Um calendário colaborativo torna público as atividades relevantes aos alunos das mesmas matérias poupando o trabalho invidual e a possível perda de atividades.
+
 #### 2.2  Descrição do Problema
 
+| Descrição do | problema |
+|---|---|
+| O problema de | perda de tempo na organização das atividades |
+| afeta | os alunos da FGA |
+| cujo imacto é | esquecimento de data de atividades das disciplinas |
+| uma boa solução seria | um calendário compartilhado onde outros alunos também informam as datas das atividades. |
+
+
+-----------------------------------------
+
 #### 2.3  Sentença de Posição do Produto
+
+
+| Descrição do | produto |
+|---|---|
+| Para | todos os alunos da FGA matriculados em disciplinas |
+| Que | querem se organizar com um calendário compartilhado |
+| o Wikalendário | é um aplicativo Android |
+| Que | compartilha eventos das disciplinas |
+| Diferente de |  |
+| Nosso produto |  |
 
 ### 3. Descrição dos Envolvidos e dos Usuários
 
