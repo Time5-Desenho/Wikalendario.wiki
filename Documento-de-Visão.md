@@ -6,7 +6,7 @@
 | 22/08/2016 | 0.2 | Adicionando introdução | Arthur Temporim |
 | 24/08/2016 | 0.3 | Adicionando as faixas de qualidade | Renata Soares |
 | 24/08/2016 | 0.4 | Adicionando recursos e restrições | Mateus Manuel |
-| 22/08/2016 | 0.5 | Adicionando Posicionamento | Arthur Temporim |
+| 25/08/2016 | 0.5 | Adicionando Posicionamento | Arthur Temporim |
 
 -----------------------------------------
 
