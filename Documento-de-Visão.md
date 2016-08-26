@@ -7,9 +7,9 @@
 | 24/08/2016 | 0.3 | Adicionando as faixas de qualidade | Renata Soares |
 | 24/08/2016 | 0.4 | Adicionando recursos e restrições | Mateus Manuel |
 | 25/08/2016 | 0.5 | Adicionando Posicionamento | Arthur Temporim |
+| 26/08/2016 | 0.6 | Adicionando Descrição dos Envolvidos e dos Usuários | João Vitor Araujo |
 
 -----------------------------------------
-
 [1. Introdução](#1-introdução)  
 [2. Posicionamento](#2-posicionamento)  
 [3. Descrição dos Envolvidos e dos Usuários](#3-descrição-dos-envolvidos-e-dos-usuários)  
@@ -68,17 +68,152 @@ Todos os alunos da FGA (Faculdade do Gama) tem o trabalho individual de se organ
 
 #### 3.1  Resumo dos Envolvidos
 
+<table style="width:100%">
+  <tr>
+    <td><b>Nome</b></td>
+    <td><b>Descrição</b></td>
+    <td><b>Responsabilidade</b></td>
+  </tr>
+  <tr>
+    <td>Equipe de Desenvolvimento</td>
+    <td>Estudantes da Universidade de Brasília da disciplina de Desenho de <i>Software</i> </td>
+    <td>Conceber, projetar e implementar o Wikalendário </td>
+  </tr>
+</table>
+
 #### 3.2  Resumo dos Usuários
+
+<table style="width:100%">
+  <tr>
+    <td><b>Nome</b></td>
+    <td><b>Descrição</b></td>
+  </tr>
+  <tr>
+    <td>Usuário</td>
+    <td>Pessoa matriculada na disciplina que deseja ter acesso ao calendário coletivo e colaborar com este </td>
+  </tr>
+  <tr>
+    <td>Administrador</td>
+    <td>Pessoa responsável por manter disciplinas cadastradas no aplicativo</td>
+  </tr>
+</table>
 
 #### 3.3  Ambiente do Usuário
 
+O aplicativo será compatível com o sistema operacional Android, com produção voltada para _smartphones_. A versão Android mínima é a 4.4 - KitKat.
+
 #### 3.4  Perfis dos Envolvidos
+
+##### 3.4.1 Equipe de Desenvolvimento
+<table style="width:100%">
+  <tr>
+    <td><b>Representantes</b></td>
+    <td>Arthur Rocha Temporim de Lacerda<br>João Vitor Araujo Moura<br>Mateus Manuel Rodrigues Bezerra<br>Renata Soares dos Santos</td>
+  </tr>
+  <tr>
+    <td><b>Descrição</b></td>
+    <td>Desenvolvedores do Projeto</td>
+  </tr>
+  <tr>
+    <td><b>Tipo</b></td>
+    <td>Estudantes da Universidade de Brasília da disciplina de Desenho de <i>Software</i>.</td>
+  </tr>
+  <tr>
+    <td><b>Responsabilidades</b></td>
+    <td>Documentar requisitos, projetar arquitetura e implementar solução</td>
+  </tr>
+  <tr>
+    <td><b>Critérios de Sucesso</b></td>
+    <td>Definição de um escopo realizável, dado o tempo da disciplina. Projeto de uma arquitetura sólida, aplicação consistente do Processo Unificado Ágil e implementação da solução devidamente mapeada nos modelos propostos</td>
+  </tr>
+  <tr>
+    <td><b>Envolvimento</b></td>
+    <td>Alto</td>
+  </tr>
+  <tr>
+    <td><b>Comentários/Problemas</b></td>
+    <td>A falta de domínio da tecnologia por parte da equipe pode ser um empecilho, se os devidos treinamentos não forem realizados</td>
+  </tr>
+</table>
 
 #### 3.5  Perfis dos Usuários
 
+<table style="width:100%">
+  <tr>
+    <td><b>Representantes</b></td>
+    <td>Usuário</td>
+  </tr>
+  <tr>
+    <td><b>Descrição</b></td>
+    <td>Aluno da FGA que deseja acessar e contribuir para o calendário compartilhado das disciplinas em que ele está matriculado</td>
+  </tr>
+  <tr>
+    <td><b>Tipo</b></td>
+    <td>Usuário comum</td>
+  </tr>
+  <tr>
+    <td><b>Responsabilidades</b></td>
+    <td>Contribuir com o calendário das disciplinas matriculadas respeitando os termos de uso do aplicativo</td>
+  </tr>
+  <tr>
+    <td><b>Critérios de Sucesso</b></td>
+    <td>Aumento da produtividade nas disciplinas e melhor organização dos estudos</td>
+  </tr>
+  <tr>
+    <td><b>Envolvimento</b></td>
+    <td>Baixo.</td>
+  </tr>
+  <tr>
+    <td><b>Comentários/Problemas</b></td>
+    <td>O usuário deve estar disposto a seguir a filosofia colaborativa do aplicativo</td>
+  </tr>
+</table>
+
+<table style="width:100%">
+  <tr>
+    <td><b>Representantes</b></td>
+    <td>Administrador</td>
+  </tr>
+  <tr>
+    <td><b>Descrição</b></td>
+    <td>Gerente do aplicativo responsável por popular a aplicação com as disciplinas e turmas de cada semestre, podendo utilizar a aplicação como um usuário comum</td>
+  </tr>
+  <tr>
+    <td><b>Tipo</b></td>
+    <td>Superusuário</td>
+  </tr>
+  <tr>
+    <td><b>Responsabilidades</b></td>
+    <td>Adicionar disciplinas a cada novo semestre, editando possíveis erros e excluindo disciplinas não mais ministradas</td>
+  </tr>
+  <tr>
+    <td><b>Critérios de Sucesso</b></td>
+    <td>Correta disponibilização de todas as disciplinas dos cinco cursos de Engenharia da FGA</td>
+  </tr>
+  <tr>
+    <td><b>Envolvimento</b></td>
+    <td>Alto</td>
+  </tr>
+  <tr>
+    <td><b>Comentários/Problemas</b></td>
+    <td>-</td>
+  </tr>
+</table>
+
 #### 3.6 Principais Necessidades dos Usuários ou dos Envolvidos
 
+| Necessidade | Prioridade | Preocupações | Solução Proposta | Solução Atual |
+| ----------- | ---------- | ------------ | ---------------- | ------------- |
+| Controlar datas de provas e entregas das disciplinas matriculadas | Alta | Não anotar datas em dias de falta | Um aplicativo que organiza as datas cadastradas pelos usuários e os apresenta a todos os inscritos na disciplina | Organização pessoal e individual |
+| Coordenar as datas de entrega e marcos de um grupo de trabalho em uma disciplina | Alta | Não conseguir informar todos usuários do grupo | Uma forma de marcar no calendário de cada usuário do aplicativo que faz parte do grupo as datas referentes a este | Organização _ad-hoc_ escolhida pelo grupo |
+| Tirar dúvidas sobre as avaliações e entregas das disciplinas | Alta | Não ter um espaço ativo o suficiente para fazer isso | Comentários em cada evento | Fóruns na plataforma _moodle_ |
+| Ter uma visão geral de todas as atividades da faculdade | Alta | Esquecer atividades devido às diversas ementas | Um calendário que apresente todas as atividades juntas | Calendário pessoal físico ou virtual |  
+
 #### 3.7  Alternativas e Concorrência
+
+##### 3.7.1 Sunrise Calendar
+
+Calendário virtual que mostra atividades e tarefas planejadas. Notifica o usuário em relação a tarefas próximas e diferencia tarefas e eventos, embora seja de caráter individual. O Wikalendário FGA diferencia-se por ser compartilhado e ter todas as disciplinas da FGA previamente cadastradas.
 
 ### 4. Visão Geral do Produto
 
@@ -88,9 +223,9 @@ Todos os alunos da FGA (Faculdade do Gama) tem o trabalho individual de se organ
 
 ### 5. Recursos do Produto
 
-O Wikalendário tem a missão de conseguir contemplar as necessidades usuais de um estudante em termos de gerenciamento de eventos e atividades de suas disciplinas. Dessa forma conterá os seguintes recursos: 
+O Wikalendário tem a missão de conseguir contemplar as necessidades usuais de um estudante em termos de gerenciamento de eventos e atividades de suas disciplinas. Dessa forma conterá os seguintes recursos:
 
-* Colaboração em eventos, proporcionando ao usuário cooperar na adição de informações dos eventos e até mesmo a criação de novos eventos, 
+* Colaboração em eventos, proporcionando ao usuário cooperar na adição de informações dos eventos e até mesmo a criação de novos eventos,
 
 * Organização em grupos, pois em certas ocasiões os eventos que ocorrem na disciplina se limitam a um círculo de estudantes. Dessa maneira será possível criar grupos e adicionar pessoas ao mesmo.
 
@@ -116,14 +251,14 @@ O acesso ao aplicativo será realizado atrás de aparelhos eletrônicos que port
 
 O design será desenvolvido em XML e deverá ser intuitivo e um facilitador para o usuário.
 
-#### 7.4 Requisito de Portabilidade 
+#### 7.4 Requisito de Portabilidade
 
 O aplicativo estará disponível na _Google Play_ e será portável em aparelhos que possuam o sistema operacional _Android_ a partir da versão mínima 4.4 KitKat.
 
 #### 7.5 Requisito de Confiabilidade
 
 O sistema irá garantir a persistência e a integridade das informações/datas disponibilizadas pelos usuários.
- 
+
 #### 7.6 Requisito de Privacidade
 
 O sistema se responsabilizará pela privacidade dos dados pessoais informados no cadastro pelo usuário.
