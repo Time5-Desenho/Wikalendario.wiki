@@ -8,6 +8,7 @@
 | 24/08/2016 | 0.4 | Adicionando recursos e restrições | Mateus Manuel |
 | 25/08/2016 | 0.5 | Adicionando Posicionamento | Arthur Temporim |
 | 26/08/2016 | 0.6 | Adicionando Descrição dos Envolvidos e dos Usuários | João Vitor Araujo |
+| 29/08/2016 | 0.7 | Adicionando Visão Geral do Produto | João Vitor Araujo |
 
 -----------------------------------------
 [1. Introdução](#1-introdução)  
@@ -219,7 +220,15 @@ Calendário virtual que mostra atividades e tarefas planejadas. Notifica o usuá
 
 #### 4.1. Perspectiva do Produto
 
+O aplicativo oferece uma forma colaborativa de organizar as datas das disciplinas da Faculdade UnB Gama. Os alunos podem se cadastrar nas disciplinas que estão matriculados a fim de receber notificações sobre as datas das provas e entregas, recebendo notificações à medida que tais eventos fiquem próximos. Quando um aluno cadastra um evento na disciplina, este é visualizado por todos os inscritos. A aplicação também oferece a possibilidade de eventos exclusivos de grupos de trabalho, sendo restrito a um grupo de trabalho por turma para manter ao máximo a característica colaborativa do aplicativo. Em cada evento, também há a possibilidade de comentários relacionados a ele com o objetivo de tirar eventuais dúvidas dos alunos.
+
 #### 4.2. Resumo dos Recursos
+
+| Benefícios para o cliente |	Recursos de suporte |
+| ------------------------- | ------------------- |
+| Calendário com datas das disciplinas que o aluno cursa | Calendário da disciplina populado colaborativamente |
+| Organização das datas de entrega de atividades em grupo | Eventos de grupo cadastrados por membros dele |
+| Espaço dinâmico para tirar dúvidas relacionadas aos eventos das disciplinas | Sistema de comentários em cada evento |
 
 ### 5. Recursos do Produto
 
