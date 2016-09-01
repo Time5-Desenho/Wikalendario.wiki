@@ -11,7 +11,7 @@
 [3. Metas e Restrições da Arquitetura](#3-metas-e-restrições-da-arquitetura)   
 [4. Visão dos Casos de Uso](#4-visão-dos-casos-de-uso)    
 [5. Visão Lógica](#5-visão-lógica)    
-[6. Tamanho e Desempenho](#6-tamanho-e-desempenho)
+[6. Tamanho e Desempenho](#6-tamanho-e-desempenho)      
 [7. Qualidade](#7-qualidade)
 
 -----------------------------------------
