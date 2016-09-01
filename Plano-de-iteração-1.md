@@ -8,9 +8,8 @@ Versão 1.0
 
 ------------------------------------------------------
 
-## Plano
-
-### Iteração 1
+# **1. Plano - Iteração 1**
+---------------------------
 
 | Marco | Descrição | Recursos | Documento Relacionado |
 |:-----:|:---------:|:--------:|:---------------------:|
@@ -25,5 +24,7 @@ Versão 1.0
 | Documento de Arquitetura | Fornece uma visão arquitetural do sistema. | Arthur, João Vitor, Mateus, Renata | --- |
 | Glossário | Contém palavras referentes ao negócio | Mateus | --- |
 
-### Casos de Uso
-### Critérios de Aceitação
+## 2. Casos de Uso
+---------------------------
+
+## 3. Critérios de Aceitação
