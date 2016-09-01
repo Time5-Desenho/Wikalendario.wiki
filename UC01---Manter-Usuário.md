@@ -4,7 +4,7 @@
 
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
-| 25/08/2016 | 0.1 | Criação da Especificação do UC | Arthur Temporimo |
+| 25/08/2016 | 0.1 | Criação da Especificação do UC | Arthur Temporim |
 ---------------------------------------------
 
 ### 1. Descrição
