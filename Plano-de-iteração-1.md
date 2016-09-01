@@ -4,7 +4,7 @@ Versão 1.0
 
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
-| 31/08/2016 | 0.1 | Adicionando tópicos ao documento | Arthur Temporim e João Vitor Araujo |
+| 18/08/2016 | 0.1 | Criação do Plano de Iteração  | Arthur Temporim e João Vitor Araujo |
 
 ------------------------------------------------------
 
