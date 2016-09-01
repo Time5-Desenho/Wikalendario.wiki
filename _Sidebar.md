@@ -4,7 +4,8 @@
 
 ### Modelagem de Negócio
 
-* [Documento de Visão](https://github.com/Time5-Desenho/Wikalendario/wiki/Regras-de-Negócio)
+* Modelo de Domínio
+* [Regras de Negócio](https://github.com/Time5-Desenho/Wikalendario/wiki/Regras-de-Negócio)
 
 -----------------------------
 
