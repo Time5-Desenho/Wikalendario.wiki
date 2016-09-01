@@ -5,5 +5,5 @@ Este aplicativo é desenvolvido por
 
 - Arthur Temporim
 - João Vitor Araujo
-- Mateus Manoel
+- Mateus Manuel
 - Renata Soares
