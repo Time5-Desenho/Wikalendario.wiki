@@ -1,8 +1,12 @@
-* ### Disciplinas AUP
+### Disciplinas AUP
+
+-----------------------------
 
 ### Modelagem de Negócio
 
 * [Documento de Visão](https://github.com/Time5-Desenho/Wikalendario/wiki/Regras-de-Negócio)
+
+-----------------------------
 
 ### Requisitos
 
@@ -10,27 +14,42 @@
 
 * [Documento de Visão](https://github.com/Time5-Desenho/Wikalendario/wiki/Documento-de-Vis%C3%A3o)
 
-Especificação de Casos de Uso.
 -----------------------------
+
+**Especificação de Casos de Uso**
 
 * [ECU01 Manter Usuário](https://github.com/Time5-Desenho/Wikalendario/wiki/ECU---Manter-Usuário)
 * [ECU02 Manter Disciplina](https://github.com/Time5-Desenho/Wikalendario/wiki/ECU---Manter-Disciplina)
 * [ECU03 Manter Evento](https://github.com/Time5-Desenho/Wikalendario/wiki/ECU---Manter-Evento)
 
+-----------------------------
+
 ### Projeto
+
+-----------------------------
 
 ### Implementação
 
+-----------------------------
+
 ### Teste
+
+-----------------------------
 
 ### Desdobramento
 
+-----------------------------
+
 ### Gestão de Mudanças
+
+-----------------------------
 
 ### Gestão de Projeto
 
 * [Plano de Iteração 1](https://github.com/Time5-Desenho/Wikalendario/wiki/Plano-de-iteração-1)
 
+-----------------------------
+
 ### Ambiente
 
-
+-----------------------------
