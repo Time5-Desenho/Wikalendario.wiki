@@ -24,15 +24,16 @@ Versão 1.0
 | Documento de Arquitetura | Fornece uma visão arquitetural do sistema. | Arthur, João Vitor, Mateus, Renata | --- |
 | Glossário | Contém palavras referentes ao negócio | Mateus | --- |
 
-## 2. Casos de Uso
 ---------------------------
 
-Nesta iteração o seguinte caso de uso deve ser implementado.
+## 2. Casos de Uso
+
+Nesta iteração o seguinte caso de uso deve ser implementado:
 
 ### UC01 - Manter Usuário
 
 ## 3. Critérios de Aceitação
 
-### 1. A funcionalidade de `Inserir Usuário` finalizada.
+1. A funcionalidade de `Inserir Usuário` finalizada.
 
-### 2. Interface gráfica básica para navegação no aplicativo.
+2. Interface gráfica básica para navegação no aplicativo.
