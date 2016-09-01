@@ -60,7 +60,7 @@ Este caso de uso é destinado a todos os atores do sistema e consiste na seleç�
 
 * <b>Manter Evento</b>
 
-Este caso de uso é destinado a todos os atores do sistema possibilitando-o os de criar, editar, listar e excluir o cadastro de um evento. O usuário só pode excluir e editar os eventos criados por ele e o administrador pode realizar todas as ações em todos os eventos.
+Este caso de uso é destinado a todos os atores do sistema possibilitando-o os de criar, editar, listar e excluir o cadastro de um evento. 
 
 * <b>Visualizar calendário</b>
 
@@ -70,7 +70,7 @@ Este caso de uso é destinado a todos os atores do sistema  e possibilita a visu
 
 Este caso de uso é destinado a todos os atores do sistema possibilitando-o os de criar, editar, listar e excluir comentários. O usuário só pode excluir e editar os próprios comentários e o administrador pode realizar todas as ações em todos os comentários.
 
-* <b>Reportar evento</b>
+* <b>Reportar usuário</b>
 * <b>Manter grupo</b>
 
 Este caso de uso é destinado a todos os atores do sistema possibilitando-o os de criar, editar, listar e excluir grupos em uma disciplina. O usuário só pode realizar essas ações no grupo que está inserido e o administrador em todos os grupos.
