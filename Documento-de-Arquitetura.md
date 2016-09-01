@@ -43,7 +43,7 @@ Os atores do sistema são:
 
 #### 4.2 Casos de Uso
 
-Os casos de uso estão descritos no [diagrama](https://github.com/Time5-Desenho/Wikalendario/wiki/Diagrama-de-Casos-de-Uso).
+Os casos de uso estão representados no [diagrama](https://github.com/Time5-Desenho/Wikalendario/wiki/Diagrama-de-Casos-de-Uso).
 
 #### 4.3 Especificação dos casos de uso
 * <b>Manter Usuário</b>
