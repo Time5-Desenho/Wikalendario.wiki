@@ -28,7 +28,7 @@ Esta Especificação Suplementar se aplica ao sistema de comércio eletrônico *
 
 **Supplementary Specification**, Sistema de Mensagens do Collegiate Sports. Disponível em: [http://www.funpar.ufpr.br:8080/rup/examples/csports/ex_suppspc1.htm](http://www.funpar.ufpr.br:8080/rup/examples/csports/ex_suppspc1.htm). Acesso em 01 set. 2016.
 
-[Documento de Visão do Wikalendário](https://github.com/Time5-Desenho/Wikalendario/wiki/Documento-de-Vis%C3%A3o).
+[Documento de Visão do Wikalendário]. Disponível em [https://github.com/Time5-Desenho/Wikalendario/wiki/Documento-de-Vis%C3%A3o](https://github.com/Time5-Desenho/Wikalendario/wiki/Documento-de-Vis%C3%A3o).
 
 ## 1.5 Visão Geral
 
