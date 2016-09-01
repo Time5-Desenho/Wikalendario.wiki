@@ -4,7 +4,7 @@
 
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
-| 30/08/2016 | 0.1 | Criação da Especificação do UC | Arthur Temporimo |
+| 25/08/2016 | 0.1 | Criação da Especificação do UC | Arthur Temporimo |
 ---------------------------------------------
 
 ### 1. Descrição
@@ -13,7 +13,7 @@ Quando o visitante baixa o aplicativo, ele deve criar o seu cadastro informando 
 
 ### 2. Ator Principal
 
-Estudante.
+Usuário.
 
 ### 3. Condições
 
