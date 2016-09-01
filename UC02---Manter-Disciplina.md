@@ -1,4 +1,4 @@
-# ECU02 - Manter Disciplina
+# UC02 - Manter Disciplina
 
 ### 1. Descrição
 
