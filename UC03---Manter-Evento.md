@@ -1,4 +1,4 @@
-# ECU03 - Manter Evento
+# UC03 - Manter Evento
 
 ### 1. Descrição
 
