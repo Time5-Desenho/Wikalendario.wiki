@@ -15,4 +15,9 @@ Versão 1.0
 | Marco | Descrição | Recursos | Documento Relacionado |
 |:-----:|:---------:|:--------:|:---------------------:|
 | Escolha do Tema | Reuniões para decidir o tema do projeto | Arthur, João Vitor, Mateus, Renata | --- |
-| Cronograma | Reuniões para decidir o tema do projeto | Arthur, João Vitor, Mateus, Renata | --- |
+| Cronograma | Artefato que contém as datas de começo e fim de cada atividade. | Arthur, João Vitor, Mateus, Renata | --- |
+| Documento de Visão | Artefato que contém o escopo geral do projeto. | Arthur, João Vitor, Mateus, Renata | --- |
+| Modelo de Caso de uso | Especificação dos Requisitos do projeto na forma de UC | Arthur, João Vitor, Mateus, Renata | --- |
+| Regras de Negócio | Artefato que define as exigências do negócio que regem o aplicativo. | Arthur, João Vitor, 
+Mateus, Renata | --- |
+| Regras de Negócio |  | Arthur, João Vitor, Mateus, Renata | --- |
