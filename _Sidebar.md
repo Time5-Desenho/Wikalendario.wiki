@@ -15,6 +15,8 @@
 
 * [Documento de Visão](https://github.com/Time5-Desenho/Wikalendario/wiki/Documento-de-Vis%C3%A3o)
 
+* [Documento de Arquitetura](https://github.com/Time5-Desenho/Wikalendario/wiki/Documento-de-Arquitetura)
+
 * [Especificação Suplementar](https://github.com/Time5-Desenho/Wikalendario/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
 
 
