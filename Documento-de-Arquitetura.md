@@ -3,6 +3,7 @@
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
 |01/09/2016| 0.1 | Adicionando os tópicos ao documento| Renata Soares|
+|01/09/2016| 0.2 | Introdução, metas e restrições da arquitetura, visão dos casos de uso e tamanho e desempenho| Renata Soares|
 
 -----------------------------------------
 
@@ -72,7 +73,7 @@ Este caso de uso é destinado a todos os atores do sistema possibilitando-o os d
 
 * <b>Reportar usuário</b>
 
-Este caso de uso é destinado a denúncias ao comportamento de outros usuários para que seja analisado e avaliado quais ações corretivas devem ser realizadas pelo administrador.
+Este caso de uso é destinado à denúncias ao comportamento de outros usuários para que seja analisado e avaliado quais ações corretivas devem ser realizadas pelo administrador.
 
 * <b>Manter grupo</b>
 
@@ -83,5 +84,13 @@ Este caso de uso é destinado a todos os atores do sistema possibilitando-o os d
 Este caso de uso é destinado somente ao administrador possibilitando-o os de criar, editar, listar e excluir disciplinas no aplicativo de acordo com eventuais mudanças nos dados.
  
 ### 5. Visão Lógica
+
+A visão lógica depende do padrão de projeto que será utilizado.
+
 ### 6. Tamanho e Desempenho
+
+O aplicativo deve ser desenvolvido de forma que não demande a memória do aparelho eletrônico demasiadamente e deve suportar um grande volume de acessos simultâneos e dados. 
+
 ### 7. Qualidade
+
+A qualidade depende do padrão de projeto que será utilizado.
