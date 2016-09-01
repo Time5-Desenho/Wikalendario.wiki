@@ -1,6 +1,6 @@
-# Artefatos:
+### Disciplinas AUP:
 
-## Modelagem de Negócio:
+#### Modelagem de Negócio:
 
 ## Requisitos:
 
