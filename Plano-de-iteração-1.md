@@ -32,3 +32,7 @@ Nesta iteração o seguinte caso de uso deve ser implementado.
 ### UC01 - Manter Usuário
 
 ## 3. Critérios de Aceitação
+
+### 1. A funcionalidade de `Inserir Usuário` finalizada.
+
+### 2. Interface gráfica básica para navegação no aplicativo.
