@@ -38,6 +38,7 @@
 
 ### Gestão de Projeto
 
+* [Cronograma](https://github.com/Time5-Desenho/Wikalendario/wiki/Cronograma)
 * [Plano de Iteração 1](https://github.com/Time5-Desenho/Wikalendario/wiki/Plano-de-iteração-1)
 
 -----------------------------
