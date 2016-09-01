@@ -27,4 +27,8 @@ Versão 1.0
 ## 2. Casos de Uso
 ---------------------------
 
+Nesta iteração o seguinte caso de uso deve ser implementado.
+
+### UC01 - Manter Usuário
+
 ## 3. Critérios de Aceitação
