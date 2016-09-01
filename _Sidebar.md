@@ -19,9 +19,9 @@
 
 **Especificação de Casos de Uso**
 
-* [ECU01 Manter Usuário](https://github.com/Time5-Desenho/Wikalendario/wiki/ECU---Manter-Usuário)
-* [ECU02 Manter Disciplina](https://github.com/Time5-Desenho/Wikalendario/wiki/ECU---Manter-Disciplina)
-* [ECU03 Manter Evento](https://github.com/Time5-Desenho/Wikalendario/wiki/ECU---Manter-Evento)
+* [ECU01 Manter Usuário](https://github.com/Time5-Desenho/Wikalendario/wiki/ECU01---Manter-Usuário)
+* [ECU02 Manter Disciplina](https://github.com/Time5-Desenho/Wikalendario/wiki/ECU02---Manter-Disciplina)
+* [ECU03 Manter Evento](https://github.com/Time5-Desenho/Wikalendario/wiki/ECU03---Manter-Evento)
 
 -----------------------------
 
