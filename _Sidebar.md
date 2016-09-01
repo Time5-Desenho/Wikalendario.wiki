@@ -1,4 +1,4 @@
-### Disciplinas AUP
+* ### Disciplinas AUP
 
 ### Modelagem de Negócio
 
@@ -10,7 +10,8 @@
 
 * [Documento de Visão](https://github.com/Time5-Desenho/Wikalendario/wiki/Documento-de-Vis%C3%A3o)
 
-** Especificação de Casos de Uso.
+Especificação de Casos de Uso.
+-----------------------------
 
 * [ECU01 Manter Usuário](https://github.com/Time5-Desenho/Wikalendario/wiki/ECU---Manter-Usuário)
 * [ECU02 Manter Disciplina](https://github.com/Time5-Desenho/Wikalendario/wiki/ECU---Manter-Disciplina)
