@@ -1,4 +1,4 @@
-# ECU01 - Manter Usuário
+# UC01 - Manter Usuário
 
 [1. Descrição](#1-descrição)  
 [2. Ator Principal](#2-ator-principal)  
