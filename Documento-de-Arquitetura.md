@@ -71,6 +71,9 @@ Este caso de uso é destinado a todos os atores do sistema  e possibilita a visu
 Este caso de uso é destinado a todos os atores do sistema possibilitando-o os de criar, editar, listar e excluir comentários. O usuário só pode excluir e editar os próprios comentários e o administrador pode realizar todas as ações em todos os comentários.
 
 * <b>Reportar usuário</b>
+
+Este caso de uso é destinado a denúncias ao comportamento de outros usuários para que seja analisado e avaliado quais ações corretivas devem ser realizadas pelo administrador.
+
 * <b>Manter grupo</b>
 
 Este caso de uso é destinado a todos os atores do sistema possibilitando-o os de criar, editar, listar e excluir grupos em uma disciplina. O usuário só pode realizar essas ações no grupo que está inserido e o administrador em todos os grupos.
