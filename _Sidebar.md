@@ -23,6 +23,7 @@
 
 * [Especificação Suplementar](https://github.com/Time5-Desenho/Wikalendario/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
 
+* [Diagrama de Sequência do Sistema](https://github.com/Time5-Desenho/Wikalendario/wiki/Diagrama-de-Sequ%C3%AAncia-do-Sistema)
 
 -----------------------------
 
