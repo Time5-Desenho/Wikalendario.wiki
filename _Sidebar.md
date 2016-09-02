@@ -31,6 +31,18 @@
 * [UC01 Manter Usuário](https://github.com/Time5-Desenho/Wikalendario/wiki/UC01---Manter-Usuário)
 * [UC02 Criar Disciplina](https://github.com/Time5-Desenho/Wikalendario/wiki/UC02---Criar-Disciplina)
 * [UC03 Manter Evento](https://github.com/Time5-Desenho/Wikalendario/wiki/UC03---Manter-Evento)
+* [UC04 Realizar Login]()
+* [UC05 Manter disciplina]()
+* [UC06 Selecionar disciplina]()
+* [UC07 Ler disciplina]()   
+* [UC08 Atualizar disciplina]()
+* [UC09 Deletar disciplina]()
+* [UC10 Manter Evento]()
+* [UC11 Manter grupo]()
+* [UC12 Manter comentário]()
+* [UC13 Visualizar calendário]()
+* [UC14 Reportar usuário]()
+* [UC15 Visualizar log de modificações]()
 
 -----------------------------
 
