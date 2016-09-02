@@ -81,8 +81,28 @@ Este caso de uso é destinado a todos os atores do sistema possibilitando-o os d
 
 * <b>Manter disciplina</b>    
 
-Este caso de uso é destinado somente ao administrador possibilitando-o os de criar, editar, listar e excluir disciplinas no aplicativo de acordo com eventuais mudanças nos dados.
- 
+Este caso de uso é destinado somente ao administrador possibilitando-o de criar, editar, listar e excluir disciplinas no aplicativo de acordo com eventuais mudanças nos dados.
+
+* <b>Ler disciplina</b>
+
+Este caso de uso é destinado a todos os atores do sistema e consiste na visualização da disciplina.
+
+* <b>Visualizar log de modificações</b>
+
+Este caso de uso é destinado somente ao administrador possibilitando-o de ver um histórico de modificações que foram feitas pelos usuários em um determinado evento.
+
+* <b>Criar disciplina</b>
+
+Este caso de uso é destinado somente ao administrador possibilitando-o de criar uma disciplina para o aplicativo.
+
+* <b>Atualizar disciplina</b>
+
+Este caso de uso é destinado somente ao administrador possibilitando-o de editar uma disciplina para o aplicativo.
+
+* <b>Deletar disciplina</b>
+
+Este caso de uso é destinado somente ao administrador possibilitando-o de deletar uma disciplina para o aplicativo.
+
 ### 5. Visão Lógica
 
 A visão lógica depende do padrão de projeto que será utilizado.
