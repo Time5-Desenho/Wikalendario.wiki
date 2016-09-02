@@ -7,3 +7,5 @@ Este aplicativo é desenvolvido por
 - João Vitor Araujo
 - Mateus Manuel
 - Renata Soares
+
+![wikalendario-2.0](https://github.com/Time5-Desenho/Wikalendario/wiki/logo.png)
