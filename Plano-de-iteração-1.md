@@ -5,6 +5,7 @@ Versão 1.0
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
 | 18/08/2016 | 0.1 | Criação do Plano de Iteração  | Arthur Temporim e João Vitor Araujo |
+| 22/08/2016 | 0.1 | Atualização do Plano de Iteração  | Arthur Temporim e João Vitor Araujo |
 
 ------------------------------------------------------
 
