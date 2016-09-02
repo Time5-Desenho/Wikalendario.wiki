@@ -2,8 +2,8 @@
 
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
-| 30/08/2016 | 0.1 | Criação das Regras de negócio | Arthur Temporim |
-| 31/08/2016 | 1.0 | Atualização das Regras de negócio | Arthur Temporim e João V. Araujo |
+| 15/08/2016 | 0.1 | Criação das Regras de negócio | Arthur Temporim |
+| 19/08/2016 | 1.0 | Atualização das Regras de negócio | Arthur Temporim e João V. Araujo |
 
 Neste documento são descritas as regras de negócio aplicadas no projeto.
 
