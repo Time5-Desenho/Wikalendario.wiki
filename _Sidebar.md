@@ -25,7 +25,7 @@
 **Especificação de Casos de Uso**
 
 * [UC01 Manter Usuário](https://github.com/Time5-Desenho/Wikalendario/wiki/UC01---Manter-Usuário)
-* [UC02 Manter Disciplina](https://github.com/Time5-Desenho/Wikalendario/wiki/UC02---Manter-Disciplina)
+* [UC02 Criar Disciplina](https://github.com/Time5-Desenho/Wikalendario/wiki/UC02---Criar-Disciplina)
 * [UC03 Manter Evento](https://github.com/Time5-Desenho/Wikalendario/wiki/UC03---Manter-Evento)
 
 -----------------------------
