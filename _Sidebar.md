@@ -1,5 +1,9 @@
 ### Disciplinas AUP
 
+### Glossário
+
+[E](https://github.com/Time5-Desenho/Wikalendario/wiki/E) - [W](https://github.com/Time5-Desenho/Wikalendario/wiki/W)
+
 -----------------------------
 
 ### Modelagem de Negócio
