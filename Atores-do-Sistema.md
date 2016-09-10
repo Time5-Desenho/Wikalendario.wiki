@@ -11,7 +11,7 @@
 
 Neste documento é descrito uma lista de atores/objetivos para melhor compreensão do sistema. ** [Larman, 110] **.
 
-### 1. Tabelas
+### 2. Tabelas
 
 | Ator | Obetivo |
 |:----:|:-------:|
