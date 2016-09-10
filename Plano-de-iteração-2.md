@@ -1,5 +1,3 @@
-Versão 1.0
-
 ### Histórico de Revisões
 
 | Data | Versão | Descrição | Autor |
