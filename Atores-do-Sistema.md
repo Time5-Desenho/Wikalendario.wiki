@@ -16,4 +16,4 @@ Neste documento é descrito uma lista de atores/objetivos para melhor compreens�
 | Ator | Obetivo |
 |:----:|:-------:|
 | Usuário | Tem como objetivos principais, se cadastrar em disciplinas, criar e visualizar eventos que atendem o seu interesse. |
-| Sistema | Responsável por interagir com o usuário fornecendo retorno à suas requisições. |
+| Administrador | Tem como objetivos principais, garantir que o aplicativo esteja sendo utilizado devidamente pelos seus usuários. Além de ser capaz de fazer tudo que o `usuário` faz, também pode *visualizar log de modificações*, *Criar Disciplina*, *Atualizar Disciplina* e *Deletar Disciplina*. |
