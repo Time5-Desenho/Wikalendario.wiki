@@ -37,12 +37,11 @@
 * [UC06 Manter Evento](https://github.com/Time5-Desenho/Wikalendario/wiki/UC03---Manter-Evento)
 * [UC07 Realizar Login]()
 * [UC08 Selecionar disciplina]()
-* [UC09 Manter Evento]()
-* [UC10 Manter grupo]()
-* [UC11 Manter comentário]()
-* [UC12 Visualizar calendário]()
-* [UC13 Reportar usuário]()
-* [UC14 Visualizar log de modificações]()
+* [UC9 Manter grupo]()
+* [UC10 Manter comentário]()
+* [UC11 Visualizar calendário]()
+* [UC12 Reportar usuário]()
+* [UC13 Visualizar log de modificações]()
 
 -----------------------------
 
@@ -51,6 +50,9 @@
 * [Cronograma](https://github.com/Time5-Desenho/Wikalendario/wiki/Cronograma)
 * [Plano de Iteração 1](https://github.com/Time5-Desenho/Wikalendario/wiki/Plano-de-iteração-1)
 * [Plano de iteração 2](https://github.com/Time5-Desenho/Wikalendario/wiki/Plano-de-iteração-2)
+* [Plano de iteração 3](https://github.com/Time5-Desenho/Wikalendario/wiki/Plano-de-iteração-3)
+* [Plano de iteração 4](https://github.com/Time5-Desenho/Wikalendario/wiki/Plano-de-iteração-4)
+* [Plano de iteração 5](https://github.com/Time5-Desenho/Wikalendario/wiki/Plano-de-iteração-5)
 
 
 -----------------------------
