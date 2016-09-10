@@ -5,6 +5,7 @@ Versão 1.0
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
 | 25/08/2016 | 0.1 | Adicionando tópicos ao documento | Arthur Temporim |
+| 10/09/2016 | 1.0 | Atualizando Plano de iteração | Arthur Temporim |
 
 ------------------------------------------------------
 
@@ -18,6 +19,7 @@ Versão 1.0
 | Atualização do Modelo de Domínio | --- | Arthur, João Vitor, Mateus, Renata | --- |
 | Atualização do Modelo de Caso de Uso | --- | Arthur, João Vitor, Mateus, Renata | --- |
 | Atualização do Diagrama de Classes | --- | Arthur, João Vitor, Mateus, Renata | --- |
+| Criação de protótipos | --- | Arthur e  Mateus | --- |
 | Implementação do UC2 | --- | Arthur, João Vitor, Mateus, Renata | --- |
 
 ---------------------------
