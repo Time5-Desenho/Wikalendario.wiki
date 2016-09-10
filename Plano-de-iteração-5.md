@@ -11,11 +11,11 @@
 
 | Marco | Descrição | Recursos |
 |:-----:|:---------:|:--------:|
+| Implementação do UC9 | --- | Arthur, João Vitor, Mateus, Renata |
 | Implementação do UC10 | --- | Arthur, João Vitor, Mateus, Renata |
 | Implementação do UC11 | --- | Arthur, João Vitor, Mateus, Renata |
 | Implementação do UC12 | --- | Arthur, João Vitor, Mateus, Renata |
 | Implementação do UC13 | --- | Arthur, João Vitor, Mateus, Renata |
-| Implementação do UC14 | --- | Arthur, João Vitor, Mateus, Renata |
 
 
 ---------------------------
@@ -24,11 +24,11 @@
 
 Nesta iteração o seguinte caso de uso deve ser implementado:
 
-### UC010 - Manter grupo
-### UC011 - Manter comentário
-### UC012 - Visualizar calendário
-### UC013 - Reportar Usuário
-### UC014 - Visualizar log de modificações
+### UC09 - Manter grupo
+### UC010 - Manter comentário
+### UC011 - Visualizar calendário
+### UC012 - Reportar Usuário
+### UC013 - Visualizar log de modificações
 
 ## 3. Critérios de Aceitação
 
