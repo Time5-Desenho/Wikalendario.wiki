@@ -10,15 +10,15 @@
 # **1. Plano - Iteração 2**
 ---------------------------
 
-| Marco | Descrição | Recursos | Documento Relacionado |
-|:-----:|:---------:|:--------:|:---------------------:|
-| Atualização do Documento de arquitetura | --- | Arthur, João Vitor, Mateus, Renata | --- |
-| Atualização da Especificação Suplementar | --- | Arthur, João Vitor, Mateus, Renata | --- |
-| Atualização do Modelo de Domínio | --- | Arthur, João Vitor, Mateus, Renata | --- |
-| Atualização do Modelo de Caso de Uso | --- | Arthur, João Vitor, Mateus, Renata | --- |
-| Atualização do Diagrama de Classes | --- | Arthur, João Vitor, Mateus, Renata | --- |
-| Criação de protótipos | --- | Arthur e  Mateus | --- |
-| Implementação do UC2 | --- | Arthur, João Vitor, Mateus, Renata | --- |
+| Marco | Descrição | Recursos |
+|:-----:|:---------:|:--------:|
+| Atualização do Documento de arquitetura | --- | Arthur, João Vitor, Mateus, Renata |
+| Atualização da Especificação Suplementar | --- | Arthur, João Vitor, Mateus, Renata |
+| Atualização do Modelo de Domínio | --- | Arthur, João Vitor, Mateus, Renata |
+| Atualização do Modelo de Caso de Uso | --- | Arthur, João Vitor, Mateus, Renata |
+| Atualização do Diagrama de Classes | --- | Arthur, João Vitor, Mateus, Renata |
+| Criação de protótipos | --- | Arthur e  Mateus |
+| Implementação do UC2 | --- | Arthur, João Vitor, Mateus, Renata |
 
 ---------------------------
 
