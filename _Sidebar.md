@@ -8,8 +8,9 @@
 
 ### Modelagem de Negócio
 
-* :white_check_mark: [Modelo de Domínio](https://github.com/Time5-Desenho/Wikalendario/wiki/Modelo-de-Domínio)
-* :white_check_mark: [Regras de Negócio](https://github.com/Time5-Desenho/Wikalendario/wiki/Regras-de-Negócio)
+:white_check_mark: [Modelo de Domínio](https://github.com/Time5-Desenho/Wikalendario/wiki/Modelo-de-Domínio)
+
+:white_check_mark: [Regras de Negócio](https://github.com/Time5-Desenho/Wikalendario/wiki/Regras-de-Negócio)
 
 -----------------------------
 
