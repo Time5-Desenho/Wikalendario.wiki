@@ -31,17 +31,29 @@
 **Especificação de Casos de Uso**
 
 :white_check_mark: [UC01 Manter Usuário](https://github.com/Time5-Desenho/Wikalendario/wiki/UC01---Manter-Usuário)
+
 :ballot_box_with_check: [UC02 Criar Disciplina](https://github.com/Time5-Desenho/Wikalendario/wiki/UC02---Criar-Disciplina)
+
 :x: [UC03 Ler disciplina]()   
+
 :x: [UC04 Atualizar disciplina]()
+
 :x: [UC05 Deletar disciplina]()
+
 :x: [UC06 Manter Evento](https://github.com/Time5-Desenho/Wikalendario/wiki/UC03---Manter-Evento)
+
 :x: [UC07 Realizar Login]()
+
 :x: [UC08 Selecionar disciplina]()
+
 :x: [UC9 Manter grupo]()
+
 :x: [UC10 Manter comentário]()
+
 :x: [UC11 Visualizar calendário]()
+
 :x: [UC12 Reportar usuário]()
+
 :x: [UC13 Visualizar log de modificações]()
 
 -----------------------------
@@ -49,10 +61,15 @@
 ### Gestão de Projeto
 
 :white_check_mark: [Cronograma](https://github.com/Time5-Desenho/Wikalendario/wiki/Cronograma)
+
 :white_check_mark: [Plano de Iteração 1](https://github.com/Time5-Desenho/Wikalendario/wiki/Plano-de-iteração-1)
+
 :x: [Plano de iteração 2](https://github.com/Time5-Desenho/Wikalendario/wiki/Plano-de-iteração-2)
+
 :x: [Plano de iteração 3](https://github.com/Time5-Desenho/Wikalendario/wiki/Plano-de-iteração-3)
+
 :x: [Plano de iteração 4](https://github.com/Time5-Desenho/Wikalendario/wiki/Plano-de-iteração-4)
+
 :x: [Plano de iteração 5](https://github.com/Time5-Desenho/Wikalendario/wiki/Plano-de-iteração-5)
 
 
