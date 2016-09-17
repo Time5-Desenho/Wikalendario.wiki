@@ -2,8 +2,9 @@
 
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
-| 25/08/2016 | 0.1 | Adicionando tópicos ao documento | Arthur Temporim |
-| 10/09/2016 | 1.0 | Atualizando Plano de iteração | Arthur Temporim |
+| 25/08/2016 | 0.1 | Tópicos ao documento adicionados | Arthur Temporim |
+| 10/09/2016 | 1.0 | Atualização no Plano de iteração | Arthur Temporim |
+| 17/09/2016 | 1.1 | Atualização no Plano de iteração | Arthur Temporim |
 
 ------------------------------------------------------
 
@@ -26,14 +27,22 @@
 
 Nesta iteração o seguinte caso de uso deve ser implementado:
 
-### UC02 - Manter Disciplinas
+### UC02 - criar Disciplinas
+### UC03 - Ler Disciplinas
+### UC04 - Atualizar Disciplinas
+### UC05 - Deletar Disciplinas
+
 
 ## 3. Critérios de Aceitação
 
-1. Parser capaz de pegar dados das disciplinas da UnB-Gama e inserir no banco de dados.
+1. Criar banco de dados para armazenar as discipinas da UnB-Gama.
 
-2. A funcionalidade de `Inserir Disciplinas` finalizada.
+2. Parser capaz de pegar dados das disciplinas da UnB-Gama e inserir no banco de dados.
 
-3. Mostrar as disciplinas na Interface do Sistema.
+3. Implementar CRUD de disciplinas.
 
-4. Interface gráfica básica para navegação no aplicativo.
+3. A funcionalidade de `Inserir Disciplinas` finalizada.
+
+4. Mostrar as disciplinas na Interface do Sistema.
+
+5. Interface gráfica básica para navegação no aplicativo referente às disciplinas.
