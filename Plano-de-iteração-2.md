@@ -20,6 +20,9 @@
 | Atualização do Diagrama de Classes | --- | Arthur, João Vitor, Mateus, Renata |
 | Criação de protótipos | --- | Arthur e  Mateus |
 | Implementação do UC2 | --- | Arthur, João Vitor, Mateus, Renata |
+| Implementação do UC3 | --- | Arthur, João Vitor, Mateus, Renata |
+| Implementação do UC4 | --- | Arthur, João Vitor, Mateus, Renata |
+| Implementação do UC5 | --- | Arthur, João Vitor, Mateus, Renata |
 
 ---------------------------
 
