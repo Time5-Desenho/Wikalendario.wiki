@@ -36,7 +36,7 @@
 
 :ballot_box_with_check: [UC03 Ler disciplina](https://github.com/Time5-Desenho/Wikalendario/wiki/UC03---Ler-Disciplina)
 
-:x: [UC04 Atualizar disciplina]()
+:ballot_box_with_check: [UC04 Atualizar disciplina](https://github.com/Time5-Desenho/Wikalendario/wiki/UC04---Atualizar-Disciplina)
 
 :x: [UC05 Deletar disciplina]()
 
