@@ -3,6 +3,7 @@
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
 | 10/09/2016 | 0.1 | Criação Plano de iteração | Arthur Temporim |
+| 17/09/2016 | 1.0 | Criação Plano de iteração | Arthur Temporim |
 
 ------------------------------------------------------
 
