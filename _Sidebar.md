@@ -64,7 +64,7 @@
 
 :white_check_mark: [Plano de Iteração 1](https://github.com/Time5-Desenho/Wikalendario/wiki/Plano-de-iteração-1)
 
-:x: [Plano de iteração 2](https://github.com/Time5-Desenho/Wikalendario/wiki/Plano-de-iteração-2)
+:white_check_mark: [Plano de iteração 2](https://github.com/Time5-Desenho/Wikalendario/wiki/Plano-de-iteração-2)
 
 :x: [Plano de iteração 3](https://github.com/Time5-Desenho/Wikalendario/wiki/Plano-de-iteração-3)
 
