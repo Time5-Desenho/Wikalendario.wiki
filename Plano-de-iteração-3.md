@@ -11,13 +11,9 @@
 
 | Marco | Descrição | Recursos |
 |:-----:|:---------:|:--------:|
-| Atualização do Documento de arquitetura | --- | Arthur, João Vitor, Mateus, Renata |
-| Atualização da Especificação Suplementar | --- | Arthur, João Vitor, Mateus, Renata |
-| Atualização do Modelo de Domínio | --- | Arthur, João Vitor, Mateus, Renata |
-| Atualização do Modelo de Caso de Uso | --- | Arthur, João Vitor, Mateus, Renata |
-| Atualização do Diagrama de Classes | --- | Arthur, João Vitor, Mateus, Renata |
-| Criação de protótipos | --- | Arthur e  Mateus |
-| Implementação do UC2 | --- | Arthur, João Vitor, Mateus, Renata |
+| Implementação do UC6 | --- | Arthur, João Vitor, Mateus, Renata |
+| Implementação do UC7 | --- | Arthur, João Vitor, Mateus, Renata |
+| Implementação do UC8 | --- | Arthur, João Vitor, Mateus, Renata |
 
 ---------------------------
 
