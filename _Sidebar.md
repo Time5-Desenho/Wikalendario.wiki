@@ -34,7 +34,7 @@
 
 :ballot_box_with_check: [UC02 Criar Disciplina](https://github.com/Time5-Desenho/Wikalendario/wiki/UC02---Criar-Disciplina)
 
-:ballot_box_with_check: [UC03 Ler disciplina](https://github.com/Time5-Desenho/Wikalendario/wiki/UC02---Ler-Disciplina)
+:ballot_box_with_check: [UC03 Ler disciplina](https://github.com/Time5-Desenho/Wikalendario/wiki/UC03---Ler-Disciplina)
 
 :x: [UC04 Atualizar disciplina]()
 
