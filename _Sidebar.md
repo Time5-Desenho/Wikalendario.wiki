@@ -40,7 +40,7 @@
 
 :ballot_box_with_check: [UC05 Deletar disciplina](https://github.com/Time5-Desenho/Wikalendario/wiki/UC05---Deletar-Disciplina)
 
-:ballot_box_with_check: [UC06 Manter Evento](https://github.com/Time5-Desenho/Wikalendario/wiki/UC03---Manter-Evento)
+:ballot_box_with_check: [UC06 Manter Evento](https://github.com/Time5-Desenho/Wikalendario/wiki/UC06---Manter-Evento)
 
 :x: [UC07 Realizar Login]()
 
