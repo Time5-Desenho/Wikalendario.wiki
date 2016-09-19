@@ -42,6 +42,8 @@ Este caso de uso se inicia quando o usuário seleciona a opção *disciplinas*.
 
 ### 4.2 Fluxo Alternativo
 
+#### 4.2.1 FA01 - Seleção de Filtro
+
 1. Com a selecção de algum filtro a lista de disciplinas apresentada deve ser tratada e apresentada de acordo com o filtro.
 
 ### 4.3 Fluxo de Exceção
