@@ -5,6 +5,7 @@
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
 | 17/09/2016 | 0.1 | Criação do Caso de Uso | Arthur Temporim |
+| 19/09/2016 | 0.5 | Atualização do Caso de Uso | Arthur Temporim |
 
 
 -------------------------------------------------------------------------
@@ -43,8 +44,14 @@ Este caso de uso se inicia quando o usuário seleciona a opção `deletar discip
 
 3. Administrador confirma operação.
 
-  i. Administrador cancela operação.
+  i. Administrador cancela operação. `[FA01]`
 
 ### 4.2 Fluxo Alternativo
 
-  i. O sistema volta para tela da `disciplina`.
+#### 4.2.1 FA01 - Cancelamento
+
+  i. O sistema volta para tela da *disciplina*.
+
+### 4.3 Fluxo de Exceção
+
+Não se aplica.
