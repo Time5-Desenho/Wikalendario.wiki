@@ -5,6 +5,7 @@
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
 | 17/09/2016 | 0.1 | Criação do Caso de Uso | Arthur Temporim |
+| 19/09/2016 | 0.5 | Atualização do Caso de Uso | Arthur Temporim |
 
 
 -------------------------------------------------------------------------
@@ -33,12 +34,16 @@ Lista de disciplinas apresentadas ao usuário.
 
 ### 4.1 Fluxo Básico
 
-Este caso de uso se inicia quando o usuário seleciona a opção `disciplinas`.
+Este caso de uso se inicia quando o usuário seleciona a opção *disciplinas*.
 
 1. É mostrado uma lista com as disciplinas.
 
-1.1 O usuário seleciona um filtro.
+  i. O usuário seleciona um filtro. `[FA01]`
 
 ### 4.2 Fluxo Alternativo
 
-1.1 Com a selecção de algum filtro a lista de disciplinas apresentada deve ser tratada e apresentada de acordo com o filtro.
+1. Com a selecção de algum filtro a lista de disciplinas apresentada deve ser tratada e apresentada de acordo com o filtro.
+
+### 4.3 Fluxo de Exceção
+
+Não se aplica.
