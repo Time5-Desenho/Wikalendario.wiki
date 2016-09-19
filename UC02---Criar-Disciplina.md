@@ -5,7 +5,8 @@
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
 | 28/08/2016 | 0.1 | Criação do Caso de Uso | Arthur Temporim |
-| 31/08/2016 | 0.1 | Atualização do Caso de Uso | Arthur Temporim |
+| 31/08/2016 | 0.5 | Atualização do Caso de Uso | Arthur Temporim |
+| 17/09/2016 | 0.5 | Atualização do Caso de Uso | Arthur Temporim |
 
 -------------------------------------------------------------------------
 
@@ -31,14 +32,20 @@ Não se aplica.
 
 ### 4.1 Fluxo Básico
 
-Este caso se inicia executando o `script` de aplicação do *parser*.
+Este caso se inicia executando o *script* de aplicação do *parser*.
 
 1. Execução do parser com Sucesso.
 
-1.1 Algum erro ocorre na execução do `script`.
+  i. Algum erro ocorre na execução do *script*. `[FA01]`
 
 2. Adicionar disciplina manualmente pela interface.
 
 ### 4.2 Fluxo Alternativo
 
-1.1 Com a ocorrência de erros, a execução do *parser* deve ser verificada.
+#### 4.2.1 FA01 - Ocorrência de erro
+
+1. Com a ocorrência de erros, a execução do *parser* deve ser verificada. `[FA01]`
+
+### 4.3 Fluxo de Exceção
+
+Não se aplica.
