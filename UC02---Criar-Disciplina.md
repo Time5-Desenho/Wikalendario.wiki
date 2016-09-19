@@ -6,7 +6,7 @@
 |:----:|:------:|:---------:|:-----:|
 | 28/08/2016 | 0.1 | Criação do Caso de Uso | Arthur Temporim |
 | 31/08/2016 | 0.5 | Atualização do Caso de Uso | Arthur Temporim |
-| 17/09/2016 | 0.5 | Atualização do Caso de Uso | Arthur Temporim |
+| 17/09/2016 | 1.0 | Atualização do Caso de Uso | Arthur Temporim |
 
 -------------------------------------------------------------------------
 
