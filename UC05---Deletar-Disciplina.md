@@ -24,9 +24,9 @@ Administrador.
 
 [UC02](https://github.com/Time5-Desenho/Wikalendario/wiki/UC02---Criar-Disciplina) implementado.
 
-Administrador ter selecionado a `disciplina` desejada.
+Administrador ter selecionado a *disciplina* desejada.
 
-Ter selecionado a `disciplina`.
+Ter selecionado a *disciplina*.
 
 #### 3.2  Pós-condições
 
@@ -36,9 +36,9 @@ Ter selecionado a `disciplina`.
 
 ### 4.1 Fluxo Básico
 
-Este caso de uso se inicia quando o usuário seleciona a opção `deletar disciplinas`.
+Este caso de uso se inicia quando o usuário seleciona a opção *deletar disciplinas*.
 
-1. Administrador seleciona a opção `Deletar disciplina`.
+1. Administrador seleciona a opção *Deletar disciplina*.
 
 2. É apresentado uma tela de confirmação da operação
 
