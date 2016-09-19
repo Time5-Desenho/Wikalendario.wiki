@@ -45,6 +45,8 @@ Este caso de uso se inicia quando o usuário seleciona a opção *editar discipl
 
 ### 4.2 Fluxo Alternativo
 
+#### 4.2.1 FA01 - Ocorrência de erro
+
 1. Caso a alteração não seja salva, o sistema deve retornar um erro para o administrador indicando o problema.
 
 ### 4.3 Fluxo de Exceção
