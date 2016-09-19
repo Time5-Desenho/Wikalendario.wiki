@@ -18,14 +18,26 @@ Estar cadastrado na disciplina.
 
 Não se aplica.
 
-### 4. Fluxo Básico
+## 4. Fluxo de Eventos
 
-Este caso de uso se inicia quando o usuário seleciona a opção de `criar evento`.
+### 4.1 Fluxo Básico
+
+Este caso de uso se inicia quando o usuário seleciona a opção de **criar evento**.
 
 1. É selecionado a data desejada para criar evento.
+
 2. O usuário informa os dados do evento.
-2.1. Algum campo do envento está inválido.
+
+  i. Algum campo do envento está inválido.
+
 3. O Evento é criado com sucesso.
 
-### 5. Fluxo Alternativo
-2.i. Caso algum dado não esteja de acordo com o desejado se deve pedir a correção do dado pelo usuário.
+### 4.2 Fluxo Alternativo
+
+#### 4.2.1 FA01 - Ocorrência de erro
+
+i. Caso algum dado não esteja de acordo com o desejado se deve pedir a correção do dado pelo usuário.
+
+### 4.3 Fluxo de Exceção
+
+Não se aplica.
