@@ -5,6 +5,7 @@
 | Data | Versão | Descrição | Autor |
 |:----:|:------:|:---------:|:-----:|
 | 17/09/2016 | 0.1 | Criação do Caso de Uso | Arthur Temporim |
+| 19/09/2016 | 0.5 | Atualização do Caso de Uso | Arthur Temporim |
 
 
 -------------------------------------------------------------------------
@@ -32,16 +33,20 @@ Dados da disciplina atualizados.
 
 ### 4.1 Fluxo Básico
 
-Este caso de uso se inicia quando o usuário seleciona a opção `editar disciplinas`.
+Este caso de uso se inicia quando o usuário seleciona a opção *editar disciplinas*.
 
-1. Os campos da `disciplina` ficam disponíveis para edição.
+1. Os campos da *disciplina* ficam disponíveis para edição.
 
 2. O Administrador atualiza os dados desejados.
 
-3. A opção de `salvar alterações` é selecionada.
+3. A opção de *salvar alterações* é selecionada.
 
-3.1 A alteração não é salva no base de dados.
+  i. A alteração não é salva no base de dados. `[FA01]`
 
 ### 4.2 Fluxo Alternativo
 
-3.1 Caso a alteração não seja salva, o sistema deve retornar um erro para o administrador indicando o problema.
+1. Caso a alteração não seja salva, o sistema deve retornar um erro para o administrador indicando o problema.
+
+### 4.3 Fluxo de Exceção
+
+Não se aplica.
