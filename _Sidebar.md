@@ -22,6 +22,8 @@
 
 :ballot_box_with_check: [Documento de Arquitetura](https://github.com/Time5-Desenho/Wikalendario/wiki/Documento-de-Arquitetura)
 
+:white_check_mark: [Diagrama de Classes](https://github.com/Time5-Desenho/Wikalendario/wiki/Diagrama-de-Classe)
+
 :white_check_mark: [Especificação Suplementar](https://github.com/Time5-Desenho/Wikalendario/wiki/Especifica%C3%A7%C3%A3o-Suplementar)
 
 :white_check_mark: [Diagrama de Sequência do Sistema](https://github.com/Time5-Desenho/Wikalendario/wiki/Diagrama-de-Sequ%C3%AAncia-do-Sistema)
@@ -76,3 +78,7 @@
 
 
 -----------------------------
+
+### Padrões de Projeto
+
+:white_check_mark: [Padrões GRASP](https://github.com/Time5-Desenho/Wikalendario/wiki/Padr%C3%B5es-GRASP)
