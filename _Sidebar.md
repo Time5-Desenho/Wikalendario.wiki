@@ -26,6 +26,8 @@
 
 :white_check_mark: [Diagrama de Sequência do Sistema](https://github.com/Time5-Desenho/Wikalendario/wiki/Diagrama-de-Sequ%C3%AAncia-do-Sistema)
 
+:white_check_mark: [Diagrama de Sequência](https://github.com/Time5-Desenho/Wikalendario/wiki/Diagrama-de-Sequ%C3%AAncia)
+
 -----------------------------
 
 **Especificação de Casos de Uso**
