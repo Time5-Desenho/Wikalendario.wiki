@@ -1,3 +1,7 @@
+## Versão 1.5
+
+![diagrama-de-classe-15](https://github.com/Time5-Desenho/Wikalendario/wiki/imagens/class_diagram_v15.png)
+
 ## Versão 1.0
 
 ![diagrama-de-classe-1](https://github.com/Time5-Desenho/Wikalendario/wiki/class_diagram_v2.png)
