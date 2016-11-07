@@ -1,0 +1,33 @@
+{
+ "name": "Model",
+ "children": [
+  {
+   "name": "model1",
+   "children": [
+    {
+     "name": "model2",
+     "children": [
+      {"name": "method1", "size": 3938},
+      {"name": "method2", "size": 3812},
+      {"name": "method3", "size": 6714},
+      {"name": "method4", "size": 743}
+     ]
+    },
+    {
+     "name": "model3",
+     "children": [
+      {"name": "method5", "size": 3534},
+      {"name": "method6", "size": 5731},
+      {"name": "method7", "size": 7840},
+      {"name": "method8", "size": 5914},
+      {"name": "method9", "size": 3416}
+     ]
+    },
+    {
+     "name": "model4",
+     "children": [
+      {"name": "method10", "size": 7074}
+     ]
+    }
+   ]
+  }
