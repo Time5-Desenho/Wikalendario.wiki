@@ -20,7 +20,7 @@
 
 :white_check_mark: [Documento de Visão](https://github.com/Time5-Desenho/Wikalendario/wiki/Documento-de-Vis%C3%A3o)
 
-:ballot_box_with_check: [Documento de Arquitetura](https://github.com/Time5-Desenho/Wikalendario/wiki/Documento-de-Arquitetura)
+:white_check_mark: [Documento de Arquitetura](https://github.com/Time5-Desenho/Wikalendario/wiki/Documento-de-Arquitetura)
 
 :white_check_mark: [Diagrama de Classes](https://github.com/Time5-Desenho/Wikalendario/wiki/Diagrama-de-Classe)
 
