@@ -23,7 +23,7 @@ Estar `seguindo` a disciplina onde deseja-se criar o grupo.
 
 #### 3.2  Pós-Condições
 
-Outros alunos adicionados pode criar eventos para o grupo.
+Outros alunos adicionados podem criar eventos para o grupo.
 
 ## 4. Fluxo de Eventos
 
