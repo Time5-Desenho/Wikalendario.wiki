@@ -35,8 +35,6 @@ Este caso de uso se inicia quando o administrador seleciona a opção de `verifi
 
 ### 4.2 Fluxo Alternativo
 
-#### 4.2.1 FA01 - Visualizar perfil
-
 Não se aplica.
 
 ### 4.3 Fluxos de Exceção
