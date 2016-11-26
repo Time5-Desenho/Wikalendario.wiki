@@ -36,29 +36,29 @@
 
 :white_check_mark: [UC01 Manter Usuário](https://github.com/Time5-Desenho/Wikalendario/wiki/UC01---Manter-Usuário)
 
-:ballot_box_with_check: [UC02 Criar Disciplina](https://github.com/Time5-Desenho/Wikalendario/wiki/UC02---Criar-Disciplina)
+:white_check_mark: [UC02 Criar Disciplina](https://github.com/Time5-Desenho/Wikalendario/wiki/UC02---Criar-Disciplina)
 
-:ballot_box_with_check: [UC03 Ler disciplina](https://github.com/Time5-Desenho/Wikalendario/wiki/UC03---Ler-Disciplina)
+:white_check_mark: [UC03 Ler disciplina](https://github.com/Time5-Desenho/Wikalendario/wiki/UC03---Ler-Disciplina)
 
-:ballot_box_with_check: [UC04 Atualizar disciplina](https://github.com/Time5-Desenho/Wikalendario/wiki/UC04---Atualizar-Disciplina)
+:white_check_mark: [UC04 Atualizar disciplina](https://github.com/Time5-Desenho/Wikalendario/wiki/UC04---Atualizar-Disciplina)
 
-:ballot_box_with_check: [UC05 Deletar disciplina](https://github.com/Time5-Desenho/Wikalendario/wiki/UC05---Deletar-Disciplina)
+:white_check_mark: [UC05 Deletar disciplina](https://github.com/Time5-Desenho/Wikalendario/wiki/UC05---Deletar-Disciplina)
 
-:ballot_box_with_check: [UC06 Manter Evento](https://github.com/Time5-Desenho/Wikalendario/wiki/UC06---Manter-Evento)
+:white_check_mark: [UC06 Manter Evento](https://github.com/Time5-Desenho/Wikalendario/wiki/UC06---Manter-Evento)
 
-:x: [UC07 Realizar Login]()
+:white_check_mark: [UC07 Realizar Login](https://github.com/Time5-Desenho/Wikalendario/wiki/UC07---Realizar-Login)
 
-:x: [UC08 Selecionar disciplina]()
+:white_check_mark: [UC08 Selecionar Disciplina](https://github.com/Time5-Desenho/Wikalendario/wiki/UC08---Selecionar-Disciplina)
 
-:x: [UC9 Manter grupo]()
+:white_check_mark: [UC9 Manter Grupo](https://github.com/Time5-Desenho/Wikalendario/wiki/UC09---Manter-Grupo)
 
-:x: [UC10 Manter comentário]()
+:ballot_box_with_check: [UC10 Manter Comentário](https://github.com/Time5-Desenho/Wikalendario/wiki/UC10---Manter-Comentário)
 
-:x: [UC11 Visualizar calendário]()
+:white_check_mark: [UC11 Visualizar Calendário](https://github.com/Time5-Desenho/Wikalendario/wiki/UC11---Visualizar-Calendario)
 
-:x: [UC12 Reportar usuário]()
+:ballot_box_with_check: [UC12 Reportar Usuário](https://github.com/Time5-Desenho/Wikalendario/wiki/UC12---Reportar-Usuario)
 
-:x: [UC13 Visualizar log de modificações]()
+:ballot_box_with_check: [UC13 Visualizar Log de Modificações](https://github.com/Time5-Desenho/Wikalendario/wiki/UC13---Visualizar-Log-de-Modificacoes)
 
 -----------------------------
 
