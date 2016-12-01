@@ -1,10 +1,3 @@
-### Histórico de Revisões
-
-| Data | Versão | Descrição | Autor |
-|:----:|:------:|:---------:|:-----:|
-|01/09/2016| 0.1 | Adicionando os tópicos ao documento| Renata Soares|
-|01/09/2016| 0.2 | Introdução, metas e restrições da arquitetura, visão dos casos de uso e tamanho e desempenho| Renata Soares|
-
 -----------------------------------------
 
 [1. Introdução](#1-introdução)    
@@ -13,8 +6,9 @@
 [4. Visão dos Casos de Uso](#4-visão-dos-casos-de-uso)    
 [5. Visão Lógica](#5-visão-lógica)    
 [6. Tamanho e Desempenho](#6-tamanho-e-desempenho)      
-[7. Qualidade](#7-qualidade)
-[8. Referências Bibliográficas](#8-referências-bibliográficas)
+[7. Qualidade](#7-qualidade)     
+[8. _Technical Memo_](#8-technical-memo)     
+[9. Referências Bibliográficas](#9-referências-bibliográficas)      
 
 -----------------------------------------
 
@@ -32,7 +26,6 @@ O estudo para a escolha de um padrão de projeto ainda não foi concluído.
 * A versão mínima do _Android_ para a instalação do aplicativo é a 4.4 KitKat.
 * O aplicativo deve possuir uma base de dados robusta que suporte um grande volume de dados.
 * O aplicativo será hospedado na _Google Play_.
-* O banco de dados será implementado com _SQlite_ que é uma biblioteca desenvolvida na linguagem de programação C que implementa um banco de dados SQL.
 * O aplicativo deve utilizar os dados disponíveis na [plataforma de matrícula da Universidade de Brasília](https://matriculaweb.unb.br/).
 * Os dados devem ser atualizados semestralmente.
 
@@ -114,3 +107,47 @@ O aplicativo deve ser desenvolvido de forma que não demande a memória do apare
 ### 7. Qualidade
 
 A qualidade depende do padrão de projeto que será utilizado.
+
+### 8. _Technical Memo_
+
+#### Questão
+
+Tecnologia utilizada para a implementação da persistência de dados do Wikalendário.
+
+#### Resumo da Solução
+
+Utilização do _ORMLite_ para diminuir a complexidade da implementação da persistência de dados da aplicação.
+
+#### Fatores
+
+* _Plugin_ robusto para a criação de tabelas e colunas no banco de dados.
+* _Plugin_ robusto para a consulta de dados no banco de dados.
+* _Plugin_ robusto para a alteração e exclusão de dados no banco de dados.
+
+#### Solução
+
+A utilização do ORMLite na aplicação que provê as seguintes funcionalidades:
+
+* Simplifica a configuração das classes com a adição de anotações Java.
+* Poderosas classes abstratas de objeto de acesso a banco de dados (DAO).
+* _QueryBuilder_ flexível para construir facilmente consultas simples e complexas.
+* Suporta _MySQL_, _Postgres_, _Microsoft SQL Server_, _H2_, _Derby_, _HSQLDB_ e _Sqlite_ e pode ser estendido a bases de dados adicionais com relativa facilidade.
+* Suporte provisório para _DB2_, _Oracle_, _ODBC_ e _Netezza_.
+* Manipula instruções SQL "compiladas" para tarefas de consulta repetitivas.
+* Suporta objetos "estrangeiros" com o campo de classe sendo o objeto, mas um ID armazenado na tabela do banco de dados.
+* Suporte básico para transações de banco de dados.
+* Auto gera _SQL_ para criar e soltar tabelas de banco de dados.
+* Suporte de configuração do Spring para DAOs e configurações de classe.
+* Suporte para configuração de tabelas e campos sem anotações.
+
+#### Motivação
+
+A implementação da persistência de dados na aplicação deve ser simplificada para melhor facilitar o desenvolvimento e portanto o tempo será otimizado. Para isso, é necessário a escolha de um _plugin_ robusto que proporcione a simplificação da implementação e que seja seguro para a aplicação.
+
+#### Alternativas consideradas
+
+Foram analisados outros _plugins_ semelhantes que são o _SugarORM_,o _GreenDAO_, o _Active Android_ e  o _Realm_.
+
+### 9. Referências Bibliográficas
+
+* LARMAN, Craig. Utilizando UML e padrões: uma introdução à análise e ao projeto orientados a objetos e ao desenvolvimento interativo. 3. ed. Porto Alegre: Bookman, 2007.
